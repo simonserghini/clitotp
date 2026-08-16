@@ -886,7 +886,8 @@ Examples:
 
 Storage: a flat tab-separated file at <data-dir>/secrets.tsv
   ($CLIOTP_DATA_DIR, else $XDG_CONFIG_HOME/cliotp, else ~/.config/cliotp),
-  written with 0600 perms inside a 0700 directory. Secrets are plaintext.
+  written with 0600 perms inside a 0700 directory. Secrets are AES-256
+  encrypted at rest (key stored alongside in master.key).
 EOF
 }
 
